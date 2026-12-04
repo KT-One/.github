@@ -27,7 +27,7 @@ We operate as a research-first organization - small, focused, and deliberately e
 ### Preprints
 
 - Minh Tam Nguyen, Duc-Kha Vu, Özgür E. Müstecaplıoğlu, Fatih Ozaydin. “Differentiable collision-model control for multipartite state engineering: reachability, geometry, and preparation cost.” _arXiv_ (2026). [Read Here](https://arxiv.org/abs/2611.29556)
-- Duc-Kha Vu, Minh Tam Nguyen, Özgür E. Müstacaplıoğlu, Fatih Ozaydin. “Optimizer or physics? Machine-learning surrogates for collision-based preparation of multipartite entangled quantum states.” _arXiv_ (2026). [Read Here](https://arxiv.org/abs/2611.29384)
+- Duc-Kha Vu, Minh Tam Nguyen, Özgür E. Müstecaplıoğlu, Fatih Ozaydin. “Optimizer or physics? Machine-learning surrogates for collision-based preparation of multipartite entangled quantum states.” _arXiv_ (2026). [Read Here](https://arxiv.org/abs/2611.29384)
 
 ### Roadmap
 
