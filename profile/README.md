@@ -22,7 +22,9 @@ We operate as a research-first organization - small, focused, and deliberately e
 
 ### Published Work
 
-- Duc-Kha Vu, Minh Tam Nguyen, Özgür E. Müstecaplıoğlu, Fatih Ozaydin. "Intelligent Control of Collisional Architectures for Deterministic Multipartite State Engineering." _Quantum Science and Technology_ (under review). [arXiv:2602.08526](https://arxiv.org/abs/2602.08526)
+- Duc-Kha Vu, Minh Tam Nguyen, Özgür E. Müstecaplıoğlu, Fatih Ozaydin. “Intelligent control of collisional architectures for multipartite Dicke-state preparation.” _Physical Review A_ (2026). [Read Here](https://doi.org/10.1103/3cy6-5pdq)
+- Minh Tam Nguyen, Duc-Kha Vu, Özgür E. Müstecaplıoğlu, Fatih Ozaydin. “Differentiable collision-model control for multipartite state engineering: reachability, geometry, and preparation cost.” _arXiv_ (2026). [Read Here](https://arxiv.org/abs/2611.29556)
+- Duc-Kha Vu, Minh Tam Nguyen, Özgür E. Müstecaplıoğlu, Fatih Ozaydin. “Optimizer or physics? Machine-learning surrogates for collision-based preparation of multipartite entangled quantum states.” _arXiv_ (2026). [Read Here](https://arxiv.org/abs/2611.29384)
 
 ### Roadmap
 
